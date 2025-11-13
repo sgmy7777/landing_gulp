@@ -1,0 +1,45 @@
+.title-1 {
+	font-weight: 700;
+	font-size: 72px;
+	// font-size: clamp(2rem, -3.395rem + 10.53vw, 4.5rem);
+	line-height: 110%;
+	color: var(--black);
+
+	@include mobile {
+		font-size: 32px;
+	}
+}
+
+.title-2 {
+	font-weight: 700;
+	font-size: 48px;
+	// font-size: clamp(1.625rem, -1.342rem + 5.79vw, 3rem);
+	line-height: 120%;
+	color: var(--black);
+
+	@include mobile {
+		font-weight: 600;
+		font-size: 26px;
+	}
+}
+
+.subtitle-1 {
+	font-weight: 500;
+	font-size: 24px;
+	color: var(--gray-dark);
+
+	@include mobile {
+		font-size: 18px;
+	}
+}
+
+.subtitle-2 {
+	font-weight: 500;
+	font-size: 20px;
+	// font-size: clamp(1rem, 0.461rem + 1.05vw, 1.25rem);
+	color: var(--gray-dark);
+
+	@include mobile {
+		font-size: 16px;
+	}
+}

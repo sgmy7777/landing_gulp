@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/main.css" />
+
+		<link rel="icon" type="image/x-icon" href="./img/favicons/favicon.svg" />
+		<link rel="apple-touch-icon" sizes="180x180" href="./img/favicons/apple-touch-icon.png" />
+		<title>Trail Bliss | ВебКадеми</title>
+	</head>
+
+	<body>
+		<header class="header">
+			<div class="container">
+				<nav class="header__row">
+					<ul class="header-list">
+						<li class="header-list__item">
+							<a href="#" class="header-link">Home</a>
+						</li>
+						<li class="header-list__item">
+							<a href="#" class="header-link">Pricing</a>
+						</li>
+						<li class="header-list__item">
+							<a href="#" class="header-link">Blog</a>
+						</li>
+					</ul>
+
+					<div class="logo">
+						<span class="logo__icon">
+							<!-- <img src="./img/logo/logo.svg" alt=""> -->
+							<img src="./img/svgSprite/stack/svg/sprite.stack.svg#logo" width="24" height="27" alt="logo" />
+						</span>
+						<span class="logo__text">Trail Bliss</span>
+					</div>
+
+					<ul class="header-list">
+						<li class="header-list__item">
+							<a href="#" class="header-link">Testimonial</a>
+						</li>
+						<li class="header-list__item">
+							<a href="#" class="header-link">FAQ</a>
+						</li>
+						<li class="header-list__item">
+							<a href="#" class="header-button">Contact Us</a>
+						</li>
+					</ul>
+
+					<div class="header__mobile-btn">
+						<button class="mobile-nav-btn">
+							<div class="nav-icon"></div>
+						</button>
+					</div>
+				</nav>
+			</div>
+		</header>
+		<section class="hero">
+			<div class="container">
+				<div class="hero__grid">
+					<div class="hero__title">
+						<h1 class="title-1">Discover Your Next Great Adventure with Trail Bliss</h1>
+					</div>
+
+					<div class="hero__desc">
+						<div class="subtitle-1">
+							<p>Uncover hidden gems, plan seamless trips, and make memories that last a&#160;lifetime. Your journey to bliss begins here.</p>
+						</div>
+
+						<a class="button" href="#">
+							Start Exploring
+							<svg class="button__icon">
+								<use href="./img/svgsprite/sprite.symbol.svg#btn-right-black"></use>
+							</svg>
+						</a>
+					</div>
+
+					<div class="hero__picture">
+						<!-- <picture>
+<source srcset="./img/hero/hero.webp 1x, ./img/hero/hero@2x.webp 2x" type="image/webp">
+<source srcset="./img/hero/hero.jpg 1x, ./img/hero/hero@2x.jpg 2x" type="image/jpeg">
+<img class="hero__img" src="./img/hero/hero.jpg" alt="">
+</picture> -->
+
+						<picture>
+							<source media="(max-width: 599px)" srcset="./img/hero/hero-mobile.webp 1x, ./../../img/hero/hero-mobile@2x.webp 2x" />
+							<source media="(max-width: 599px)" srcset="./img/hero/hero-mobile.jpg 1x, ./../../img/hero/hero-mobile@2x.jpg 2x" />
+
+							<source media="(min-width: 600px)" srcset="./img/hero/hero.webp 1x, ./../../img/hero/hero@2x.webp 2x" />
+							<source media="(min-width: 600px)" srcset="./img/hero/hero.jpg 1x, ./../../img/hero/hero@2x.jpg 2x" />
+							<img class="hero__img" src="./img/hero/hero.jpg" srcset="./img/hero/hero@2x.jpg 2x" alt="" />
+						</picture>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="feature-section">
+			<div class="container">
+				<!-- Заголовок секции -->
+				<div class="feature-section__heading">
+					<div class="feature-section__title">
+						<h2 class="title-2">Travel Tales That Inspire Adventure</h2>
+					</div>
+					<div class="feature-section__subtitle subtitle-1">
+						<p>Prepare for the journey of&#160;a&#160;lifetime! Explore our unforgettable experiences.</p>
+					</div>
+				</div>
+
+				<!-- Карточки -->
+				<div class="feature-section__cards">
+					<div class="feature-card feature-card--gradient feature-card--col-4-desktop feature-card--col-4-tablet feature-card--1">
+						<!-- Ссылка -->
+						<a href="#" class="feature-card__link"></a>
+
+						<!-- Контент -->
+						<div class="feature-card__content feature-card__content--bottom ">
+							<div class="feature-card__heading-with-arrow">
+								<h3 class="feature-card__title feature-card__title--white">Explore our adventures</h3>
+								<img src="./img/icons/card-more.svg" alt="More" />
+							</div>
+						</div>
+
+						<!-- Фон -->
+						<picture>
+							<source srcset="./img/features/01.webp 1x, ./img/features/01@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/features/01.jpg 1x, ./img/features/01@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/features/01.jpg" alt="" class="feature-card__background" />
+						</picture>
+					</div>
+
+					<div class="feature-card feature-card--col-3-desktop feature-card--col-2-tablet feature-card--2">
+						<!-- Ссылка -->
+						<a href="#" class="feature-card__link"></a>
+
+						<!-- Контент -->
+						<div class="feature-card__content">
+							<h3 class="feature-card__title">Let&#8217;s Explore in&#160;a&#160;Group Tour</h3>
+							<p class="feature-card__desc">
+								At&#160;Trail Bliss, the world is&#160;our playground. and every journey is&#160;an opportunity to&#160;discover something&#160;new. Join us&#160;as
+								we&#160;explore thunders of&#160;the world and create memories that will last a&#160;lifetime.
+							</p>
+						</div>
+					</div>
+
+					<div class="feature-card feature-card--gradient-top feature-card--col-3-desktop feature-card--col-4-tablet feature-card--3">
+						<!-- Ссылка -->
+						<a href="#" class="feature-card__link"></a>
+
+						<!-- Контент -->
+						<div class="feature-card__content">
+							<h3 class="feature-card__title feature-card__title--white">Book your custom plan with us!</h3>
+							<img class="feature-card__arrow-absolute" src="./img/icons/card-more.svg" alt="More" />
+						</div>
+
+						<!-- Фон -->
+						<picture>
+							<source srcset="./img/features/03.webp 1x, ./img/features/03@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/features/03.jpg 1x, ./img/features/03@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/features/03.jpg" alt="" class="feature-card__background" />
+						</picture>
+					</div>
+
+					<div class="feature-card feature-card--gradient feature-card--col-2-desktop feature-card--col-2-tablet feature-card--4">
+						<!-- Ссылка -->
+						<a href="#" class="feature-card__link"></a>
+
+						<!-- Контент -->
+						<div class="feature-card__content">
+							<h3 class="visually-hidden">Video in&#160;desert</h3>
+							<img class="feature-card__arrow-absolute-center" src="./img/icons/play.svg" alt="More" />
+						</div>
+
+						<!-- Фон -->
+						<picture>
+							<source srcset="./img/features/04.webp 1x, ./img/features/04@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/features/04.jpg 1x, ./img/features/04@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/features/04.jpg" alt="" class="feature-card__background" />
+						</picture>
+					</div>
+				</div>
+			</div>
+		</section>
+		<section class="mission-section">
+			<div class="container">
+				<div class="mission-section__grid">
+					<!-- Content -->
+					<div class="mission-section__content">
+						<div class="mission-section__title">
+							<h2 class="title-2">Your trusted companion in&#160;discovering the world&#8217;s hidden gems</h2>
+						</div>
+						<div class="mission-section__text subtitle-2">
+							<p>
+								We&#160;believe that every journey has a&#160;story, and every traveler deserves an&#160;unforgettable experience. Founded with a passion for
+								exploration and a&#160;commitment to&#160;excellence
+							</p>
+						</div>
+						<div class="mission-section__button">
+							<a class="button button--outline" href="#">
+								Start Exploring
+								<svg class="button__icon">
+									<use href="./img/svgsprite/sprite.symbol.svg#btn-right-black"></use>
+								</svg>
+							</a>
+						</div>
+					</div>
+
+					<!-- Picture -->
+					<div class="mission-section__picture">
+						<picture>
+							<source srcset="./img/mission/mission.webp 1x, ./img/mission/mission@2x.webp 2x" type="image/webp" />
+							<source srcset="./img/mission/mission.jpg 1x, ./img/mission/mission@2x.jpg 2x" type="image/jpeg" />
+							<img src="./img/mission/mission.jpg" alt="Mission" class="mission-section__img" />
+						</picture>
+					</div>
+				</div>
+			</div>
+		</section>
+		<!-- <h1>Main</h1> -->
+
+		<!-- <script src="./js/index.bundle.js"></script> -->
+	</body>
+</html>

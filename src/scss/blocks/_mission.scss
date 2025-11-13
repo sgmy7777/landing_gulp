@@ -1,0 +1,52 @@
+.mission-section {
+	padding: 120px 0;
+
+	@include mobile {
+		padding: 40px 0;
+	}
+}
+.mission-section__grid {
+	display: grid;
+	grid-template-columns: repeat(12, 1fr);
+	gap: 24px;
+
+	@include mobile {
+		display: flex;
+		flex-direction: column-reverse;
+		align-items: center;
+		text-align: center;
+		gap: 20px;
+	}
+}
+.mission-section__content {
+	grid-column: 1 / 7;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 24px;
+
+	@include mobile {
+		gap: 12px;
+	}
+}
+.mission-section__title {
+}
+.title-2 {
+}
+
+.mission-section__text {
+}
+.mission-section__button {
+}
+.mission-section__picture {
+	grid-column: 8 / 13;
+
+	@include tablet {
+		grid-column: 7 / 13;
+	}
+}
+
+.mission-section__img {
+	border-radius: 16px;
+}
